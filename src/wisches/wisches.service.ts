@@ -188,6 +188,7 @@ export class WischesService {
       // если подарок, на карточке которого начато копирование, сам не является копией, то
       // он принимается за оригинальный и у него увеличивается число копий
       originalWishId = copiedWish.id;
+
       await this.update(
         { id: copiedWish.id },
         {
@@ -201,6 +202,7 @@ export class WischesService {
       const originalWish = await this.findOne({
         where: { id: originalWishId },
       });
+
       await this.update(
         { id: originalWish.id },
         {
@@ -218,7 +220,7 @@ export class WischesService {
       copied_from: originalWishId,
       owner,
     };
-    const similarUserWish = this.wishRepository.findOne({
+    const similarUserWish = await this.wishRepository.findOne({
       relations: {
         owner: true,
       },
