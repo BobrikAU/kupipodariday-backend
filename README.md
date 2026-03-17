@@ -1,29 +1,34 @@
-# API КупиПодариДай
+# KaufSchenkGib API
 
-Учебный проект Яндекс.Практикума
+[Русский](./README.ru.md)
 
-## Задачи проекта
+Lernprojekt von Yandex.Praktikum
 
-КупиПодариДай - это сервис, на котором каждый зарегистрированный пользователь может рассказать о том, какой подарок он бы хотел получить, а также скинуться на подарок для другого пользователя, указав сумму, которую готов на это потратить.\
-Задача проекта - создать бекэнд данного сервиса, основываясь на техническом задании, описании API на [SwaggerHub](https://app.swaggerhub.com/apis/zlocate/KupiPodariDay/1.0.0#/), а также на предоставленном [коде клиента](https://github.com/yandex-praktikum/kupipodariday-frontend).\
-Обучающийся должен был обеспечить полноценную работу клиентской части сервиса, в том числе обеспечить соблюдение отдельных условий (не допустить сбора средств на оплату подарка в объеме большем, чем его стоимость, и т.д.).\
-Аутентификация пользователей осуществляется с помощью пары имя пользователя - пароль. Авторизация производится с помощью JSON WebTokens.
+## Projektziele
 
-## Учебные задачи проекта
+KaufSchenkGib ist ein Dienst, mit dem jeder registrierte Nutzer mitteilen kann, welches Wunschgeschenk er erhalten möchte, und zu einem Geschenk für einen anderen Nutzer beitragen kann, indem er den gewünschten Betrag angibt.
 
-Закрепление на практике теоритических знаний и приобретение практических навыков разработки серверной части web-приложения с использованием фреймворка NestJS и реляционной базы данных PostgreSQL, организации клинет-серверного взаимодействия.
+Ziel des Projekts ist die Entwicklung des Backends dieses Dienstes auf Basis der technischen Spezifikationen, der API-Beschreibung auf [SwaggerHub](https://app.swaggerhub.com/apis/zlocate/KupiPodariDay/1.0.0#/) und des bereitgestellten [Client-Codes](https://github.com/yandex-praktikum/kupipodariday-frontend).
 
-## Использованные технологии
+Der Student war verpflichtet, die volle Funktionalität der Client-Seite des Dienstes sicherzustellen, einschließlich der Einhaltung bestimmter Bedingungen (z.B. muss die gesammelte Summe den Preis des Geschenks nicht übersteigen). Die Authentifizierung der Nutzer erfolgt mittels Benutzername und Passwort. Die Autorisierung erfolgt mittels JSON WebTokens.
+
+## Lernziele des Projekts
+
+Vertiefung der theoretischen Kenntnisse und Erwerb praktischer Fähigkeiten in der serverseitigen Entwicklung von Webanwendungen mit dem NestJS-Framework und der relationalen Datenbank PostgreSQL sowie in der Organisation der Client-Server-Interaktion.
+
+## Verwendete Technologien
 
 Node.js, NestJS, Express, TypeScript, TypeORM, PostgreSQL, Passport.js
 
-### Команды и запуск
+### Befehle und Start
 
-Предусмотрены следующие команды:\
-`npm run start:dev` - запуск проекта в режиме разработки с обновлением при сохранении изменений в коде.\
-`npm run build` - начало сборки проекта для для его размещения.
+Folgende Befehle werden unterstützt:
+`npm run start:dev` – Start des Projekts im Entwicklungsmodus mit Aktualisierungen beim Speichern von Codeänderungen.
 
-В режиме разработки проект работает по адресу https://localhost:3001. \
-Файлы для производства миграций в базе данных собраны в папке database\migrations . Для их установки используется команда `npm run migrate:up`.
+`npm run build` – Start des Build-Prozesses vom Projekt für die Bereitstellung.
 
-Отдельные настройки для работы проекта, в том числе связанные с безопасностью, предполагается указывать в файле .env , расположенном в корневом каталоге проекта. Однако в файле config.ts имеются замещающие их настройки на случай отсутствия файла .env .
+Im Entwicklungsmodus ist das Projekt unter https://localhost:3001 erreichbar.
+
+Die Dateien für die Datenbankmigrationen befinden sich im Ordner database\migrations. Verwenden Sie den Befehl `npm run migrate:up`, um sie zu installieren.
+
+Einige Projekteinstellungen, darunter auch sicherheitsrelevante, müssen in der .env-Datei des Stammvordners des Projekts festgelegt werden. Die Datei config.ts enthält Ersatzeinstellungen für den Fall, wenn die .env-Datei fehlt.
